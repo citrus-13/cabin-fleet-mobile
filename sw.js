@@ -1,5 +1,5 @@
 const prefix = 'cabin-mobile-' + self.registration.scope + ':'
-const revision='f1280c135c0bfc45'
+const revision='e408356bd4fa0347'
 const current = prefix + revision
 const assets = ["index.html","app.js","app.css","manifest.webmanifest","logo.svg","icon180.png","icon192.png","icon512.png","NOTICES.txt"]
 const base = self.registration.scope
